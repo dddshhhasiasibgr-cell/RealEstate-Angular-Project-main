@@ -1,0 +1,105 @@
+* {
+    font-family: monospace;
+    color: #fff;
+}
+
+.field {
+    border: 1px solid #000;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    max-width: 50em;
+    border-radius: 2em;
+    backdrop-filter: blur(18px);
+    box-shadow: 0 1em 1em 1em rgba(255, 255, 255, 0.2);
+}
+
+fieldset {
+    border: none;
+}
+
+h2 {
+    text-align: center;
+    font-size: 2em;
+}
+
+form {
+    padding-top: 5em;
+}
+
+button {
+    margin: 1em;
+    padding: 0.5em 1em;
+    border-radius: 100px;
+    border: 2px solid black;
+    color: #000;
+    font-weight: 580;
+}
+
+button:hover {
+    background-color: green;
+    border: 2px solid green;
+    color: #fff;
+}
+
+p {
+    padding-bottom: 1em;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+h4 {
+    padding: 0.2em;
+    font-size: 1.2em;
+}
+
+input {
+    border-radius: 1em;
+    border: 1px solid black;
+}
+
+input {
+    color: #000;
+}
+
+.error {
+    color: rgb(179, 4, 4);
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+textarea {
+    border-radius: 1em;
+    color: #000;
+}
+
+.static {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn {
+    padding: 0.1em 0.6em;
+    border-radius: 100px;
+    border: 1px solid black;
+    color: #000;
+    font-weight: 580;
+    background-color: white;
+    max-height: 2.2em;
+}
+
+.btn:hover {
+    background-color: green;
+    border: 1px solid green;
+    color: #fff;
+}
+
+img {
+    width: 13em;
+}

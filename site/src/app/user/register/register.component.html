@@ -1,0 +1,46 @@
+<div class="mainDiv">
+    <form [formGroup]="form" (submit)="register()">
+        <fieldset>
+            <div class="field">
+
+                <h2>Register</h2>
+                <h4>Email:</h4>
+                <label for="email"></label>
+                <input type="email" formControlName="email" name="email" id="email">
+
+                <ng-container *ngIf="form.get('email')?.touched">
+                    <p class="error" *ngIf="form.get('email')?.errors?.['required']">Email is required!</p>
+                    <p class="error" *ngIf="form.get('email')?.errors?.['EmailValidator']">Email is not valid!</p>
+                </ng-container>
+
+                <h4>Password:</h4>
+                <label for="password"></label>
+                <input type="password" formControlName="password" name="password" id="password">
+
+                <ng-container *ngIf="form.get('password')?.touched">
+                    <p class="error" *ngIf="form.get('password')?.errors?.['required']">Password is required!</p>
+                    <p class="error" *ngIf="form.get('password')?.errors?.['minlength']">Password must
+                        be at least 6 characters!</p>
+                </ng-container>
+
+                <h4>Repeat Password:</h4>
+                <label for="re-password"></label>
+                <input type="password" formControlName="rePass" name="rePass" id="rePass">
+
+                <ng-container *ngIf="form.get('rePass')?.touched">
+                    <p class="error" *ngIf="form.get('rePass')?.errors?.['required']">Password is required!</p>
+                    <p class="error" *ngIf="form.get('rePass')?.errors?.['minlength']">Password must
+                        be at least 6 characters!</p>
+                </ng-container>
+
+                <button>Register</button>
+
+                <p class="text-center">
+                    Have an account?
+                    <a class="accBtn" routerLink="/user/login">Login</a>
+                </p>
+
+            </div>
+        </fieldset>
+    </form>
+</div>
